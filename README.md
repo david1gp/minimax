@@ -2,7 +2,7 @@
 
 Bring MiniMax coding-plan capabilities into TypeScript without dragging an MCP server into your app.
 
-`@adaptive-ds/minimax` is a focused Bun/TypeScript client for MiniMax coding-plan search and vision APIs. 
+`@adaptive-ds/minimax` is a focused Bun/TypeScript client for MiniMax coding-plan search and vision APIs.
 It is designed for backend services, scripts, workers, and app integrations that want direct `fetch`-based access instead of stdio-based MCP wiring.
 
 This package is a TypeScript reimplementation of the original MiniMax MCP project:
